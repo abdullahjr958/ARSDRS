@@ -117,7 +117,8 @@ The system should easily allow the user to input a new transaction.
 
 ## 📸 Screenshots
 
-
+<img width="1919" height="868" alt="Screenshot 2026-01-09 072443" src="https://github.com/user-attachments/assets/6c31a8ee-04a3-48ad-aa0b-3fa905ba6458" />
+<img width="1919" height="862" alt="Screenshot 2026-01-09 073752" src="https://github.com/user-attachments/assets/f99c55a3-b481-4bc2-9cb1-4bb222452886" />
 
 ---
 
