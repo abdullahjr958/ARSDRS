@@ -1,0 +1,11 @@
+# Virtual environment
+etc/
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
